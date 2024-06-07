@@ -1,0 +1,2 @@
+Currently, there is no such option to add hyperlink to the entire cover block, but someone has posted some workaround using css:
+[Add a link section for Cover Image Block Settings · Issue #12684 · WordPress/gutenberg](https://github.com/WordPress/gutenberg/issues/12684#issuecomment-1692283078)
