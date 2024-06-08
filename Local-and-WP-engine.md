@@ -18,4 +18,4 @@ The pages/posts are stored in the database. To push them, you need to push the d
 This screenshot shows how pushing works:
 ![PushingFiles](https://github.com/bcec-dev/website-rewrite/assets/171997528/0892cadb-217a-437f-b968-73c707643f78)
 
-
+Note that pushing is an easy way to clean up an environment. All the old contents including pages, posts, plugins, theme will be cleaned up.
