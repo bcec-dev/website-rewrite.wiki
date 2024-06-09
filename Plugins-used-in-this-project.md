@@ -13,7 +13,7 @@
 ## WPML Multilingual CMS
  - https://wpml.org/
  - turns WordPress websites multilingual. It adds the basic translation controls and allows content translation.
- - used to create menu bar for different language
+ - used for creating menu bar for different language
  - associate Post/Page with language so that the corresponding language of menu bar being used.
 
 ## WPML String Translation
