@@ -18,4 +18,4 @@
 
 ## WPML String Translation
  - https://wpml.org/
- - required by WPML Multilingual CMS
+ - required by WPML Multilingual CMS plugin
