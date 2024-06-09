@@ -1,5 +1,3 @@
-The following plugins are used in this project:
-
 # Advanced Custom Fields. (ACF)
  - https://www.advancedcustomfields.com/
  - used for creating new custom post type and taxonomies
