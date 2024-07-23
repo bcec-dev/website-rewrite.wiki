@@ -11,3 +11,5 @@ and also this video which using a plugin **Advanced Custom Fields**, which is mo
 this one also talks about create new template for the new post type:
 
  [Custom Post Designs are easy with WordPress Block Themes - no plugins needed!](https://www.youtube.com/watch?v=LK3L1emUWiw)
+
+For displaying custom fields, need to use a plugin **GenerateBlock** : https://wordpress.org/plugins/generateblocks/
