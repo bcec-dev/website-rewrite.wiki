@@ -1,6 +1,10 @@
 ## Advanced Custom Fields. (ACF)
  - https://www.advancedcustomfields.com/
- - used for creating new custom post type and taxonomies
+ - used for creating new custom post type, fields and taxonomies
+
+## GenerateBlocks
+ - https://wordpress.org/plugins/generateblocks/
+ - used for displaying custom fields using block editor
 
 ## Category Ajax Filter
  - https://wordpress.org/plugins/category-ajax-filter/
