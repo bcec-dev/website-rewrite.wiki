@@ -14,6 +14,10 @@
  - https://wordpress.org/plugins/child-theme-configurator/
  - used for creating child theme
 
+## Sermon Filter Plugin
+ - we created this plugin for providing sermons filtering on the watch page.
+ - source code was placed in the sermon-filter-button directory of this repo
+
 ## WPML Multilingual CMS
  - https://wpml.org/
  - turns WordPress websites multilingual. It adds the basic translation controls and allows content translation.
