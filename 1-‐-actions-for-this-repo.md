@@ -12,8 +12,13 @@ Under /.github/workflows , there are yml files which are for actions:
   - manually trigger to bump the version number of sermon-filter-plugin
   - it will tag the repo with the new version number
   - zip the sermon-filter-plugin directory and post it with the release 
+  - trigger from the 'Actions' tab: -> Run workflow
+![image](https://github.com/user-attachments/assets/276d7fbd-bbb3-4fbd-bdf3-870b2034efbd)
+
 
 - [bump_version_sermon.yml](https://github.com/bcec-dev/website-rewrite/blob/main/.github/workflows/bump_version_sermon.yml)
   - this is for sermon-filter-plugin
   - manually trigger to bump the version number of sermon-filter-plugin
   - zip the sermon-filter-plugin directory and post it with the build result under the 'Actions' tab
+  - trigger from the 'Actions' tab : -> Run workflow
+![image](https://github.com/user-attachments/assets/001de4e3-3603-4dc7-b028-49f541f9c3ff)
