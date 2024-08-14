@@ -27,3 +27,7 @@
 ## WPML String Translation
  - https://wpml.org/
  - required by WPML Multilingual CMS plugin
+
+## Simple Banner -Notification Announcement 
+ - https://wordpress.org/plugins/simple-banner/ 
+ - turns off/on anytime, you can your colors, it will show up on the top.
