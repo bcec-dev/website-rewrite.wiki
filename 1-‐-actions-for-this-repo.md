@@ -5,7 +5,7 @@ Under /.github/workflows , there are yml files which are for actions:
   - this is for sermon-filter-plugin
   - it will be triggered when there is any changes in sermon-filter-plugin in pull request or changes push to the main branch. 
   - this action will zip the sermon-filter-plugin directory and post the zip file along with the build result.
-  - all the build result will be under the 'Actions' tab.
+  - all the build results will be found under the 'Actions' tab.
 
 - [bump_version_and_release_sermon.yml](https://github.com/bcec-dev/website-rewrite/blob/main/.github/workflows/bump_version_and_release_sermon.yml)
   - this is for sermon-filter-plugin
