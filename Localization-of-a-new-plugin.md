@@ -17,6 +17,6 @@ MO stand for **Machine Object**.
 Use the wp i18n command to compile the .po files into .mo files.
 e.g
 ```
-wp i18n make-mo languages/sermon-filter-plugin-zh_hant.po
-wp i18n make-mo languages/sermon-filter-plugin-zh_hans.po
+wp i18n make-mo languages/sermon-filter-plugin-zh-hant.po
+wp i18n make-mo languages/sermon-filter-plugin-zh-hans.po
 ```
