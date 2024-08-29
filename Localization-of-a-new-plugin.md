@@ -11,12 +11,18 @@ wp i18n make-pot . languages/sermon-filter-plugin.pot
 PO stand for **Portable Object**.  
 You can create .po files based on the .pot file using Poedit or any other translation tool.  
 You can use WPML to translate each text by yourself, then export each language po file.  
+The name of the po file need to follow the language domain name and the locale
+e.g 
+```
+sermon-filter-plugin-zh_CN.po
+sermon-filter-plugin-zh_TW.po
+```
 
 3. Compile .po files to .mo files:  
 MO stand for **Machine Object**.  
 Use the wp i18n command to compile the .po files into .mo files.
 e.g
 ```
-wp i18n make-mo languages/sermon-filter-plugin-zh-hant.po
-wp i18n make-mo languages/sermon-filter-plugin-zh-hans.po
+wp i18n make-mo languages/sermon-filter-plugin-zh-CN.po
+wp i18n make-mo languages/sermon-filter-plugin-zh-TW.po
 ```
