@@ -5,6 +5,7 @@
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
  - used for displaying custom fields using block editor
+ - used for displaying sermon post
 
 ## Category Ajax Filter
  - https://wordpress.org/plugins/category-ajax-filter/
