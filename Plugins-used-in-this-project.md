@@ -1,6 +1,7 @@
 ## Advanced Custom Fields. (ACF)
  - https://www.advancedcustomfields.com/
  - used for creating new custom post type, fields and taxonomies
+ - used for creating Sermon post type, Announcement post type.
 
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
