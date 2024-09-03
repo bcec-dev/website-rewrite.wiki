@@ -17,11 +17,6 @@
  - https://wordpress.org/plugins/child-theme-configurator/
  - used for creating child theme
 
-## Custom Fonts
- - https://wordpress.org/plugins/custom-fonts/
- - used for installing Google fonts "Open Sans", which is the default font family according to the UX spec.
- - so far, we have added "Open Sans" - Regular 400, Bold 700 and Extra Bold 800. 
-
 ## Sermon Filter Plugin
  - we created this plugin for providing sermons filtering on the watch page.
  - source code was placed in the sermon-filter-button directory of this repo
