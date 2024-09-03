@@ -9,10 +9,6 @@
  - used for displaying sermon post
  - added more styles and properties setting for blocks
 
-## Category Ajax Filter
- - https://wordpress.org/plugins/category-ajax-filter/
- - used in "Watch" page for filtering posts/custom post type's posts by taxonomies
-
 ## Child Theme Configurator
  - https://wordpress.org/plugins/child-theme-configurator/
  - used for creating child theme
