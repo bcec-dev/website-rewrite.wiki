@@ -25,6 +25,12 @@
  - we created this plugin for providing sermons filtering on the watch page.
  - source code was placed in the sermon-filter-button directory of this repo
 
+## Twentig
+ - https://twentig.com/get-started/
+ - enhance core blocks to have more property and style to set
+ - e.g Cover: styles (shadow, inner border, rounded), aspect ratio, shapes, stretched link, hover effect
+ - https://twentig.com/quickstart-guide/
+
 ## WPML Multilingual CMS
  - https://wpml.org/
  - turns WordPress websites multilingual. It adds the basic translation controls and allows content translation.
