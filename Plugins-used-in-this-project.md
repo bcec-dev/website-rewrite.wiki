@@ -30,6 +30,7 @@
  - https://twentig.com/get-started/
  - enhance core blocks to have more property and style to set
  - e.g Cover: styles (shadow, inner border, rounded), aspect ratio, shapes, stretched link, hover effect
+ - stretched link setting can also be applied to 'Group', 'Column', etc. 
  - https://twentig.com/quickstart-guide/
 
 ## WPML Multilingual CMS
