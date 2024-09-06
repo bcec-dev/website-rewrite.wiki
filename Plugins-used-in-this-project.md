@@ -24,6 +24,11 @@
  - stretched link setting can also be applied to 'Group', 'Column', etc. 
  - https://twentig.com/quickstart-guide/
 
+## WP File Manager
+ - https://wordpress.org/plugins/wp-file-manager/
+ - used for file manager so that we can create directory and file using the admin page ui
+ - it is for create override templates files in theme directory for the 'Event Calendar plugin'
+
 ## WPML Multilingual CMS
  - https://wpml.org/
  - turns WordPress websites multilingual. It adds the basic translation controls and allows content translation.
