@@ -18,7 +18,7 @@ Church IT Deacan (James) should give you the following access:
 
 
 ## Some references for learning Wordpress
-- [Wordpress Overview by Orange.mp4](https://drive.google.com/file/d/1yFxxoB_MTU_-H_Pm73wj7O0bq6mdnaSd/view?usp=drive_link
+- [Wordpress Overview by Orange.mp4](https://drive.google.com/file/d/1yFxxoB_MTU_-H_Pm73wj7O0bq6mdnaSd/view?usp=drive_link)
 - we are using the twenty twenty four theme. Here are some youtube video about the theme and the block editor:
   - [10 Tips to Master the Twenty Twenty-Four WordPress Theme](https://youtu.be/y0-Syj-iN48)
   - [Customize Mobile Views on Twenty Twenty-Four Theme](https://www.youtube.com/watch?v=WRYrwW2hwUY)
