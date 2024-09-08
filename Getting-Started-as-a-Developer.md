@@ -22,5 +22,7 @@ Church IT Deacan (James) should give you the following access:
 - we are using the twenty twenty four theme. Here are some youtube video about the theme and the block editor:
   - [10 Tips to Master the Twenty Twenty-Four WordPress Theme](https://youtu.be/y0-Syj-iN48)
   - [Customize Mobile Views on Twenty Twenty-Four Theme](https://www.youtube.com/watch?v=WRYrwW2hwUY)
- 
+- block editor
+  - [Beginners Guide to Blocks and Gutenberg in WordPress](https://www.youtube.com/watch?v=sfWPPwGc2Hs) 
+  - [How to Use the WordPress Block Editor for Beginners (Detailed Tutorial)](https://www.youtube.com/watch?v=yQ8JBM3Sb5c)
 - plugins that used in this project: https://github.com/bcec-dev/website-rewrite/wiki/Plugins-used-in-this-project
