@@ -25,4 +25,5 @@ Church IT Deacan (James) should give you the following access:
 - block editor
   - [Beginners Guide to Blocks and Gutenberg in WordPress](https://www.youtube.com/watch?v=sfWPPwGc2Hs) 
   - [How to Use the WordPress Block Editor for Beginners (Detailed Tutorial)](https://www.youtube.com/watch?v=yQ8JBM3Sb5c)
+  - [Taking advantage of query loops](https://www.youtube.com/watch?v=zPb-u847stE)
 - plugins that used in this project: https://github.com/bcec-dev/website-rewrite/wiki/Plugins-used-in-this-project
