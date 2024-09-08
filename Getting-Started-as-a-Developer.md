@@ -27,3 +27,6 @@ Church IT Deacan (James) should give you the following access:
   - [How to Use the WordPress Block Editor for Beginners (Detailed Tutorial)](https://www.youtube.com/watch?v=yQ8JBM3Sb5c)
   - [Taking advantage of query loops](https://www.youtube.com/watch?v=zPb-u847stE)
 - plugins that used in this project: https://github.com/bcec-dev/website-rewrite/wiki/Plugins-used-in-this-project
+
+## Plugin created by us##
+- In this project, we have created our own plugin "sermon-filter-plugin" (https://github.com/bcec-dev/website-rewrite/tree/main/sermon-filter-plugin), which is used for displaying filter sermons buttons on the 'Watch' page, so that the UX/UI is working as design spec.
