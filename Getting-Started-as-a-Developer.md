@@ -9,7 +9,18 @@ Church IT Deacan (James) should give you the following access:
 - [UX/UI Design Spec](https://drive.google.com/drive/u/1/folders/1ok7z5fcPaZDwfhQNECHmXsKXhf7fzxn2) - google drive contains UX/UI Design Spec
 
 ## Setting up your development environment
+- WPEngine provides a [local env](https://wpengine.com/local/) to develop a website. 
+- Install the application called Local using the link.
+- use Local to pull the sources from BCEC Dev site to your local machine
+- you can then do your own testing in your local machine
+- you can also clone your site locally to do more testing
+- **Warning!!!:** Don't use Local to **Push**. It will override everything on the Dev site.
+
 
 ## Some references for learning Wordpress
 - [Wordpress Overview by Orange.mp4](https://drive.google.com/file/d/1yFxxoB_MTU_-H_Pm73wj7O0bq6mdnaSd/view?usp=drive_link
+- we are using the twenty twenty four theme. Here are some youtube video about the theme and the block editor:
+  - [10 Tips to Master the Twenty Twenty-Four WordPress Theme](https://youtu.be/y0-Syj-iN48)
+  - [Customize Mobile Views on Twenty Twenty-Four Theme](https://www.youtube.com/watch?v=WRYrwW2hwUY)
  
+- plugins that used in this project: https://github.com/bcec-dev/website-rewrite/wiki/Plugins-used-in-this-project
