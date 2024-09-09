@@ -23,6 +23,8 @@
 - after you have pull the site to local, you can use the 'WP Admin' locally
 ![image](https://github.com/user-attachments/assets/9af5d80e-ea75-4f00-855b-2f007cace4f3)
 
+- double check the php version to match with the one on online WPEngine site. 
+
 - click the 'WP Admin' will open a browser to load the wordpress admin page
 - you will be prompt for the username and password. If you have not set it yet, you need to go online WPEngine Dev site to set it. If you have issues, please contact WaiHo for help.
 -  here is sample of the admin page:
