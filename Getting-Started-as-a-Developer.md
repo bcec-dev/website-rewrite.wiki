@@ -13,7 +13,7 @@ Church IT Deacan (James) should give you the following access:
 - Install the application called Local using the link.
 - use Local to pull the sources from BCEC Dev site to your local machine (https://github.com/bcec-dev/website-rewrite/wiki/Using-'Local'-to-pull-the-BCEC-Dev-site-to-local-machine)
 - you can then do your own testing in your local machine
-- you can also clone your site locally to do more testing
+- you can also clone your site locally to do more testing. (If clone fails or take too long, just killed the app, and use 'export' then 'import' to clone the site)
 - **Warning!!!:** Don't use Local to **Push**. It will override everything on the Dev site.
 
 
