@@ -29,4 +29,4 @@ Church IT Deacan (James) should give you the following access:
 - plugins that used in this project: https://github.com/bcec-dev/website-rewrite/wiki/Plugins-used-in-this-project
 
 ## Our own plugin ##
-- In this project, we have created our own plugin "sermon-filter-plugin" (https://github.com/bcec-dev/website-rewrite/tree/main/sermon-filter-plugin), which is used for displaying filter sermons buttons on the 'Watch' page, so that the UX/UI is working as design spec.
+- In this project, we have created our own plugin "sermon-filter-plugin" (https://github.com/bcec-dev/website-rewrite/tree/main/sermon-filter-plugin), which is used for displaying filter sermons buttons on the 'Watch' page according to the design spec.
