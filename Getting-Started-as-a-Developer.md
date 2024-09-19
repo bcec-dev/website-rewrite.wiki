@@ -8,6 +8,7 @@ Church IT Deacan (James) should give you the following access:
   ![image](https://github.com/user-attachments/assets/e0e656a7-e8f7-4d85-9ffa-019ad8580e5c)
 - [UX/UI Design Spec](https://drive.google.com/drive/u/1/folders/1ok7z5fcPaZDwfhQNECHmXsKXhf7fzxn2) - google drive contains UX/UI Design Spec
 
+- Latest UX/UI Design Spec: https://xd.adobe.com/view/d8a099f0-2279-41ac-897a-5d591ffae64e-8df3/specs/
 ## Setting up your development environment
 - WPEngine provides a [local env](https://wpengine.com/local/) to develop a website. 
 - Install the application called Local using the link.
