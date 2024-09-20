@@ -1,6 +1,6 @@
 ## AddToAny Share Buttons
  - https://wordpress.org/plugins/add-to-any/
- - used to add share buttons (facebook, WhatsApp, Copy links, etc) to Event posts
+ - used for adding share buttons (facebook, WhatsApp, Copy links, etc) to Event posts
 
 ## Advanced Custom Fields. (ACF)
  - https://www.advancedcustomfields.com/
