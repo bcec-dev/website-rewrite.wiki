@@ -7,6 +7,11 @@
  - used for creating new custom post type, fields and taxonomies
  - used for creating Sermon post type, Announcement post type.
 
+## Breadcrumb Block
+ - https://wordpress.org/plugins/breadcrumb-block/
+ - added in template 'page with breadcrumb'
+ - used for submenu pages that show breadcrumb under title
+
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
  - used for displaying custom fields using block editor
