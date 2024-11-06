@@ -12,19 +12,35 @@
  - added in template 'page with breadcrumb'
  - used for submenu pages that show breadcrumb under title
 
+## Child Theme Configurator
+ - https://wordpress.org/plugins/child-theme-configurator/
+ - used for creating child theme
+
+## Duplicate Page
+ - https://wordpress.org/plugins/duplicate-page/
+ - used for duplicate posts, pages by just one click
+
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
  - used for displaying custom fields using block editor
  - used for displaying sermon post
  - added more styles and properties setting for blocks
 
-## Child Theme Configurator
- - https://wordpress.org/plugins/child-theme-configurator/
- - used for creating child theme
-
 ## Sermon Filter Plugin
  - we created this plugin for providing sermons filtering on the watch page.
  - source code was placed in the sermon-filter-button directory of this repo
+
+## Simple Banner -Notification Announcement 
+ - https://wordpress.org/plugins/simple-banner/ 
+ - turns off/on anytime, you can your colors, it will show up on the top.
+
+## SVG Support
+ - https://wordpress.org/plugins/svg-support/
+ - enable SVG upload to the media
+
+## The Events Calendar
+ - https://wordpress.org/plugins/the-events-calendar/
+ - for our events support
 
 ## Twentig
  - https://twentig.com/get-started/
@@ -48,6 +64,3 @@
  - https://wpml.org/
  - required by WPML Multilingual CMS plugin
 
-## Simple Banner -Notification Announcement 
- - https://wordpress.org/plugins/simple-banner/ 
- - turns off/on anytime, you can your colors, it will show up on the top.
