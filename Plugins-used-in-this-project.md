@@ -7,6 +7,14 @@
  - used for creating new custom post type, fields and taxonomies
  - used for creating Sermon post type, Announcement post type.
 
+## Block visibility
+ - https://wordpress.org/plugins/block-visibility/
+ - used in the English main page, Chinese main page (i.e Upcoming events), to get the category value of the event to determine to show 'red' or 'blue' color bar at the top of the highlighted event.  
+ e.g   
+![image](https://github.com/user-attachments/assets/6eaf5c9d-d071-46d2-9cf2-74b0411e5c4b)
+
+![image](https://github.com/user-attachments/assets/419fa5ad-f1b4-4d0e-bf9a-88d3bf36eb4c)
+
 ## Breadcrumb Block
  - https://wordpress.org/plugins/breadcrumb-block/
  - added in template 'page with breadcrumb'
