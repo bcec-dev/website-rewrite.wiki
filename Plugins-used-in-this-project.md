@@ -15,6 +15,9 @@
 
 ![image](https://github.com/user-attachments/assets/419fa5ad-f1b4-4d0e-bf9a-88d3bf36eb4c)
 
+The setting:   
+![image](https://github.com/user-attachments/assets/c544535b-53de-4984-b3a9-a25cfead1b50)
+
 ## Breadcrumb Block
  - https://wordpress.org/plugins/breadcrumb-block/
  - added in template 'page with breadcrumb'
