@@ -70,6 +70,7 @@ The setting:
  - turns WordPress websites multilingual. It adds the basic translation controls and allows content translation.
  - used for creating different menu bar for each languages
  - associate Post/Page with language so that the corresponding language of menu bar being used.
+ - BCEC got it free; BOD IT has the account
 
 ## WPML String Translation
  - https://wpml.org/
