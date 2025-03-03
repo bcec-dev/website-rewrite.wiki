@@ -9,14 +9,11 @@
 
 ## Block visibility
  - https://wordpress.org/plugins/block-visibility/
- - used in the English main page, Chinese main page (i.e Upcoming events), to get the category value of the event to determine to show 'red' or 'blue' color bar at the top of the highlighted event.  
- e.g   
-![image](https://github.com/user-attachments/assets/6eaf5c9d-d071-46d2-9cf2-74b0411e5c4b)
-
-![image](https://github.com/user-attachments/assets/419fa5ad-f1b4-4d0e-bf9a-88d3bf36eb4c)
+ - used in the Sermon template for displaying newsletter link text:
+![image](https://github.com/user-attachments/assets/cf1e19b8-7639-46e5-bacb-a92fbd0229ef)
 
 The setting:   
-![image](https://github.com/user-attachments/assets/c544535b-53de-4984-b3a9-a25cfead1b50)
+![image](https://github.com/user-attachments/assets/f7955c48-6909-4057-9ac0-1270d3692953)
 
 ## Breadcrumb Block
  - https://wordpress.org/plugins/breadcrumb-block/
