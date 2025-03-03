@@ -51,6 +51,11 @@ The setting:
  - https://wordpress.org/plugins/the-events-calendar/
  - for our events support
 
+## The Events Calendar Pro
+ - https://theeventscalendar.com/products/wordpress-events-calendar/ 
+ - we paid for the subscription to add this to support repeat events for 'the events calendar' plugin
+
+
 ## Twentig
  - https://twentig.com/get-started/
  - enhance core blocks to have more property and style to set
