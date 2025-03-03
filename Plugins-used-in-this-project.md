@@ -9,7 +9,7 @@
 
 ## Block visibility
  - https://wordpress.org/plugins/block-visibility/
- - used in the Sermon template for displaying newsletter link text:
+ - used in the template of Sermon post for displaying newsletter link text:
 
 ![image](https://github.com/user-attachments/assets/cf1e19b8-7639-46e5-bacb-a92fbd0229ef)
 
