@@ -29,6 +29,10 @@ The setting:
  - https://wordpress.org/plugins/duplicate-page/
  - used for duplicate posts, pages by just one click
 
+## Dynamic Year Block
+ - https://wordpress.org/plugins/dynamic-year-block/
+ - used in footer to display the current year
+
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
  - used for displaying custom fields using block editor
