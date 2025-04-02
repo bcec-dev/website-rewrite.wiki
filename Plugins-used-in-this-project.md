@@ -37,6 +37,9 @@ The setting:
  - https://wordpress.org/plugins/filebird/
  - used in 'Media' to have virtual folder to organizer uploaded media, images/document.
 
+![image](https://github.com/user-attachments/assets/5471eca6-1fd5-45e7-85be-59cf868d3135)
+
+
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
  - used for displaying custom fields using block editor
