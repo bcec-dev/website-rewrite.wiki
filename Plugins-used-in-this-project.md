@@ -31,7 +31,7 @@ The setting:
 
 ## Dynamic Year Block
  - https://wordpress.org/plugins/dynamic-year-block/
- - used in footer to display the current year
+ - used in footer to display the current year automatically
 
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
