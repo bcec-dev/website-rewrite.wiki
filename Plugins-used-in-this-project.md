@@ -33,6 +33,10 @@ The setting:
  - https://wordpress.org/plugins/dynamic-year-block/
  - used in footer to display the current year automatically
 
+## FileBird
+ - https://wordpress.org/plugins/filebird/
+ - used in 'Media' to have virtual folder to organizer uploaded media, images/document.
+
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
  - used for displaying custom fields using block editor
