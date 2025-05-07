@@ -46,6 +46,10 @@ The setting:
  - used for displaying sermon post
  - added more styles and properties setting for blocks
 
+## Random Image Block for Block Editor
+ - https://wordpress.org/plugins/random-image-block-for-block-editor/
+ - used in main home page to display random images from a gallery.
+
 ## Sermon Filter Plugin
  - we created this plugin for providing sermons filtering on the watch page.
  - source code was placed in the sermon-filter-button directory of this repo
