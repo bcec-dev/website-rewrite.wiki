@@ -33,12 +33,13 @@ The setting:
  - https://wordpress.org/plugins/dynamic-year-block/
  - used in footer to display the current year automatically
 
-## Folders
- - https://wordpress.org/plugins/folders/
+## FileBird
+ - https://wordpress.org/plugins/filebird/
  - used in 'Media' to have virtual folder to organizer uploaded media, images/document.
- - it also works for "New Event"
+ - unfortunately, it does not work for "Event" type.
 
-![image](https://github.com/user-attachments/assets/4ed03d31-617f-4483-91a7-300c16c8eb5e)
+![image](https://github.com/user-attachments/assets/e5a6941c-ebdf-4d4e-817c-f670be553847)
+
 
 ## GenerateBlocks
  - https://wordpress.org/plugins/generateblocks/
