@@ -50,6 +50,47 @@ The setting:
 ## Random Image Block for Block Editor
  - https://wordpress.org/plugins/random-image-block-for-block-editor/
  - used in main home page to display random images from a gallery.
+ - wpegnine will cache the page for 10 mins, so even the plugin change the images, but user will not see the effect. In order to fix it, we added some logic to export the images array from the plugin, and then use javascript to change the image src when reloading the page.
+ - random-image-block-forblock-editor/random-image-block.php:
+
+```
+    // new logic -- start
+    // Safely encode images array
+    $encoded_images = wp_json_encode( $images );
+    $content .= sprintf(
+	  '<script type="text/javascript">window.udRandomImages = %s;</script>',
+	  $encoded_images
+    );
+    // new logic -- end
+```
+
+  - in twentytwntyfour-child/js/custom-script.js:
+
+```
+// script to workaround the cache issue of the random image not being displayed
+  // in the homepage
+  const imgElement = document.querySelector('.ud-random-img-block__images img');
+  if (imgElement && window.udRandomImages) {
+      // Hide the image initially
+      imgElement.style.opacity = '0';
+      
+      // Array of your image URLs
+      const imageUrls = window.udRandomImages;
+      
+      // Get random image
+      const randomImage = imageUrls[Math.floor(Math.random() * imageUrls.length)];
+      
+      // Preload the new image
+      const newImg = new Image();
+      newImg.onload = function() {
+          // Once loaded, update src and show
+          imgElement.src = randomImage.url;
+          imgElement.style.opacity = '1';
+          imgElement.style.transition = 'opacity 0.3s ease-in';
+      };
+      newImg.src = randomImage.url;
+  }
+```
 
 ## Sermon Filter Plugin
  - we created this plugin for providing sermons filtering on the watch page.
