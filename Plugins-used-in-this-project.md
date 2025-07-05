@@ -16,11 +16,6 @@
 The setting:   
 ![image](https://github.com/user-attachments/assets/f7955c48-6909-4057-9ac0-1270d3692953)
 
-## Breadcrumb Block
- - https://wordpress.org/plugins/breadcrumb-block/
- - added in template 'page with breadcrumb'
- - used for submenu pages that show breadcrumb under title
-
 ## Child Theme Configurator
  - https://wordpress.org/plugins/child-theme-configurator/
  - used for creating child theme
@@ -96,9 +91,10 @@ The setting:
  - we created this plugin for providing sermons filtering on the watch page.
  - source code was placed in the sermon-filter-button directory of this repo
 
-## Simple Banner -Notification Announcement 
+## Simple Banner 
  - https://wordpress.org/plugins/simple-banner/ 
- - turns off/on anytime, you can your colors, it will show up on the top.
+ - used to display banner at the top of each page for special announcement. (e.g for snowstorm warning)
+ - there is setting page to turns off/on anytime
 
 ## SVG Support
  - https://wordpress.org/plugins/svg-support/
