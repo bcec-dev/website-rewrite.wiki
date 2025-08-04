@@ -116,6 +116,12 @@ The setting:
  - stretched link setting can also be applied to 'Group', 'Column', etc. 
  - https://twentig.com/quickstart-guide/
 
+## User Role Editor
+ - https://wordpress.org/plugins/user-role-editor/
+ - allows to create new user roles and change capabilities of each roles
+ - currently use it to create a 'Editor without Pages access' role, which I removed all "Pages" access of a "Editor" role
+ - all the 'Content' editors will be assigned to "Editor without Pages access" so that the web page design will not be touched.
+
 ## WP File Manager
  - https://wordpress.org/plugins/wp-file-manager/
  - used for file manager so that we can create directory and file using the admin page ui
