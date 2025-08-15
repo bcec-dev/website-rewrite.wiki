@@ -28,7 +28,12 @@ The setting:
  - https://wordpress.org/plugins/dynamic-year-block/
  - used in footer to display the current year automatically
 
-## FileBird
+## Enable Media Replace
+ - https://wordpress.org/plugins/enable-media-replace/
+ - enable replacing media files by uploading a new file in the "Edit Media" section of the WordPress Media Library. 
+<img width="450" height="161" alt="image" src="https://github.com/user-attachments/assets/b6b61e07-27ef-40ee-9dfe-0dd4edefb843" />
+
+## FileBird Lite
  - https://wordpress.org/plugins/filebird/
  - used in 'Media' to have virtual folder to organizer uploaded media, images/document.
  - unfortunately, it does not work for "Event" type.
@@ -86,6 +91,14 @@ The setting:
       newImg.src = randomImage.url;
   }
 ```
+
+## Redirection
+ - https://wordpress.org/plugins/redirection/
+ - used for setup 301 redirects
+ - e.g redirect "/zh-hant/category/worship-videos-tc/cantonese-worship-videos-tc/" to "/zh-hant/看片/"
+  
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/189c812c-040a-429d-90b1-df02eada96b6" />
+
 
 ## Sermon Filter Plugin
  - we created this plugin for providing sermons filtering on the watch page.
