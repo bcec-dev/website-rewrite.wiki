@@ -28,11 +28,6 @@ The setting:
  - https://wordpress.org/plugins/dynamic-year-block/
  - used in footer to display the current year automatically
 
-## Enable Media Replace
- - https://wordpress.org/plugins/enable-media-replace/
- - enable replacing media files by uploading a new file in the "Edit Media" section of the WordPress Media Library. 
-<img width="450" height="161" alt="image" src="https://github.com/user-attachments/assets/b6b61e07-27ef-40ee-9dfe-0dd4edefb843" />
-
 ## FileBird Lite
  - https://wordpress.org/plugins/filebird/
  - used in 'Media' to have virtual folder to organizer uploaded media, images/document.
