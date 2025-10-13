@@ -42,6 +42,11 @@ The setting:
  - used for displaying sermon post
  - added more styles and properties setting for blocks
 
+## Intuitive Custom Post Order
+ - https://wordpress.org/plugins/intuitive-custom-post-order/
+ - used for supporting changing order of posts ( currently only enable for Announcement post type )
+ - can use drag and drop to change the orders.
+
 ## Random Image Block for Block Editor
  - https://wordpress.org/plugins/random-image-block-for-block-editor/
  - used in main home page to display random images from a gallery.
