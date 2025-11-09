@@ -42,6 +42,11 @@ The setting:
  - used for displaying sermon post
  - added more styles and properties setting for blocks
 
+## Open External Links in a New Window
+ - https://wordpress.org/plugins/open-external-links-in-a-new-window/
+ - used for making all external links to open in new tab/window
+ - it uses Javascripts to add 'onClick' to all external links to use window.open to open the link in a new tab/window
+
 ## Intuitive Custom Post Order
  - https://wordpress.org/plugins/intuitive-custom-post-order/
  - used for supporting changing order of posts ( currently only enable for Announcement post type )
