@@ -47,6 +47,10 @@ The setting:
  - used for making all external links to open in new tab/window
  - it uses Javascripts to add 'onClick' to all external links to use window.open to open the link in a new tab/window
 
+## Popup Maker
+ - https://wordpress.org/plugins/popup-maker/
+ - used for popup of Bio in Leadership pages
+
 ## Intuitive Custom Post Order
  - https://wordpress.org/plugins/intuitive-custom-post-order/
  - used for supporting changing order of posts ( currently only enable for Announcement post type )
