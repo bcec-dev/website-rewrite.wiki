@@ -144,6 +144,11 @@ The setting:
  - currently use it to create a 'Editor without Pages access' role, which I removed all "Pages" access of a "Editor" role
  - all the 'Content' editors will be assigned to "Editor without Pages access" so that the web page design will not be touched.
 
+## WP Carousel
+ - https://wordpress.org/plugins/wp-carousel-free/
+ - carousel to display multiple images
+ - used in history page
+
 ## WP File Manager
  - https://wordpress.org/plugins/wp-file-manager/
  - used for file manager so that we can create directory and file using the admin page ui
