@@ -16,6 +16,11 @@
 The setting:   
 ![image](https://github.com/user-attachments/assets/f7955c48-6909-4057-9ac0-1270d3692953)
 
+## Carousel Slider Block
+ - https://wordpress.org/plugins/carousel-block
+ - used for create carousel with clickable image to open post/page
+ - used in Watch Sermon page to display 'Cores values' sermon selection in carousel style
+
 ## Child Theme Configurator
  - https://wordpress.org/plugins/child-theme-configurator/
  - used for creating child theme
