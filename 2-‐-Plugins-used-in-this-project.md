@@ -18,7 +18,7 @@ The setting:
 
 ## Carousel Slider Block
  - https://wordpress.org/plugins/carousel-block
- - used for create carousel with clickable image to open post/page
+ - used for creating carousel with clickable image to open post/page
  - used in Watch Sermon page to display 'Cores values' sermon selection in carousel style
 
 ## Child Theme Configurator
