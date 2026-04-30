@@ -59,7 +59,7 @@ The setting:
 
 ## Random Image Block for Block Editor
  - https://wordpress.org/plugins/random-image-block-for-block-editor/
- - used in main home page to display random images from a gallery.
+ - used in main home page to display random images from a gallery. **( Remarks: not using it now, we use youtube video instead )**
  - wpegnine will cache the page for 10 mins, so even the plugin change the images, but user will not see the effect. In order to fix it, we added some logic to export the images array from the plugin, and then use javascript to change the image src when reloading the page.
  - random-image-block-forblock-editor/random-image-block.php:
 
