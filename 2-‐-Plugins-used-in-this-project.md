@@ -153,7 +153,7 @@ The setting:
 ## WP File Manager
  - https://wordpress.org/plugins/wp-file-manager/
  - used for file manager so that we can create directory and file using the admin page ui
- - it is for create override templates files in theme directory for the 'Event Calendar plugin'
+ - it is for creating override templates files in theme directory for the 'Event Calendar plugin'
 
 ## WPML Multilingual CMS
  - https://wpml.org/
