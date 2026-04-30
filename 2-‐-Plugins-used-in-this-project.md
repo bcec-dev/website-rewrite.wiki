@@ -148,7 +148,7 @@ The setting:
 ## WP Carousel
  - https://wordpress.org/plugins/wp-carousel-free/
  - carousel to display multiple images
- - used in history page
+ - used in "Get to know us" page, "Our Story" section
 
 ## WP File Manager
  - https://wordpress.org/plugins/wp-file-manager/
