@@ -7,6 +7,12 @@
  - used for creating new custom post type, fields and taxonomies
  - used for creating Sermon post type, Announcement post type.
 
+## Advanced Database Cleaner
+ - https://wordpress.org/plugins/advanced-database-cleaner/
+ - used for cleanup the database (especially the wp_options table, somehow the wpml adds a lot of "transients" entries to the table)
+ - used for optimize the wp_options table after using the "WP-Optimize" plugin to cleanup the "transients" entries
+  <img width="257" height="318" alt="image" src="https://github.com/user-attachments/assets/ef7f9768-c49a-431f-baae-95e259914315" />
+ 
 ## Block visibility
  - https://wordpress.org/plugins/block-visibility/
  - used in the template of Sermon post for displaying newsletter link text:
@@ -149,6 +155,14 @@ The setting:
  - https://wordpress.org/plugins/wp-carousel-free/
  - carousel to display multiple images
  - used in "Get to know us" page, "Our Story" section
+
+## WP-Optimize - Clean, Compress, Cache
+ - https://wordpress.org/plugins/wp-optimize/
+ - used for cleanup database (especially the wp_options table, somehow the wpml adds a lot of "transients" entries to the table)
+ - to clean up the transients
+<img width="464" height="96" alt="image" src="https://github.com/user-attachments/assets/b9396a0c-9526-4a09-8904-c0107eca58be" />
+
+ - after removing all transitent, use "Advanced Database Cleaner" plugin to optimize the wp_option table.
 
 ## WP File Manager
  - https://wordpress.org/plugins/wp-file-manager/
