@@ -22,6 +22,10 @@
 The setting:   
 ![image](https://github.com/user-attachments/assets/f7955c48-6909-4057-9ac0-1270d3692953)
 
+## Carousel Slider Block
+ - https://wordpress.org/plugins/carousel-block/
+ - used in "Getting to Know Us" page to display the carousel slides of images for 6 cores sermons link 
+<img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/b02077d8-07b2-4408-b5ab-38495990de45" />
 
 ## Child Theme Configurator
  - https://wordpress.org/plugins/child-theme-configurator/
