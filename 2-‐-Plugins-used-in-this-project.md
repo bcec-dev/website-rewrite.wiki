@@ -141,6 +141,9 @@ The setting:
  - https://theeventscalendar.com/products/wordpress-events-calendar/ 
  - we paid for the subscription to add this to support repeat events for 'the events calendar' plugin
 
+## The Icon Block
+ - https://wordpress.org/plugins/icon-block/
+ - used in anniversary page for adding svg inline image
 
 ## Twentig
  - https://twentig.com/get-started/
